@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,19 +10,19 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Prata&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Prata&amp;display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg-dark: #070d1e;
-            --bg-light: #f8f9fa;
-            --accent-blue: #2563eb;
-            --accent-blue-dark: #1d4ed8;
-            --text-dark: #0f172a;
-            --text-light: #f8fafc;
-            --text-muted: #64748b;
+            --bg-dark: #091c31;
+            --bg-light: #faf9f6;
+            --accent-blue: #84642a;
+            --accent-blue-dark: #6e5221;
+            --text-dark: #122a41;
+            --text-light: #faf9f6;
+            --text-muted: #586673;
             --text-muted-light: #94a3b8;
-            --border-light: #e2e8f0;
+            --border-light: #e1dfd6;
             --border-dark: rgba(255, 255, 255, 0.1);
             --white: #ffffff;
         }
@@ -208,7 +208,7 @@
         .nav-dropdown-menu a:hover,
         .nav-dropdown-menu a.active {
             color: var(--accent-blue);
-            background: #f8fafc;
+            background: #faf9f6;
         }
 
         nav a:hover,
@@ -243,7 +243,7 @@
         .subpage-hero {
             padding: 6.5rem 0 5rem;
             background:
-                radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.09), transparent 30%),
+                radial-gradient(circle at 80% 20%, rgba(185,154,93, 0.09), transparent 30%),
                 var(--white);
         }
 
@@ -287,8 +287,8 @@
         .hero-meta span {
             padding: 0.55rem 0.85rem;
             color: var(--accent-blue);
-            background: #eff6ff;
-            border: 1px solid #dbeafe;
+            background: #f5f0e5;
+            border: 1px solid #e9e0cd;
             font-size: 0.72rem;
             font-weight: 700;
             letter-spacing: 0.08em;
@@ -420,7 +420,7 @@
         }
 
         .process-item:hover {
-            background: rgba(37, 99, 235, 0.08);
+            background: rgba(185,154,93, 0.08);
         }
 
         .process-number {
@@ -553,7 +553,7 @@
         }
 
         .info-value a:hover {
-            color: #60a5fa;
+            color: #e0c487;
         }
 
         .consult-form {
@@ -871,50 +871,12 @@
             }
         }
     </style>
-</head>
+<link rel="stylesheet" href="premium.css"></head>
 
-<body>
+<body class="ep-subpage">
 
     <!-- HEADER -->
-    <header>
-        <div class="container header-inner">
-            <a href="index.html" class="logo">EDEN<span>.PRIME</span></a>
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-            >
-                ☰
-            </button>
-
-            <nav id="mainNav">
-                <a href="index.html">Home</a>
-                <a href="index.html#about">About</a>
-
-                <div class="nav-dropdown">
-                    <button class="nav-dropdown-button" type="button" aria-haspopup="true">
-                        Services
-                        <span class="nav-dropdown-arrow" aria-hidden="true">⌄</span>
-                    </button>
-
-                    <div class="nav-dropdown-menu">
-                        <a href="accounting-services.html" class="active">Accounting Services</a>
-                        <a href="tax-services.html">Tax Services</a>
-                        <a href="payroll-services.html">Payroll Services</a>
-                        <a href="legal-follow-up.html">Legal Follow-Up</a>
-                        <a href="corporate-setup.html">Corporate Setup</a>
-                    </div>
-                </div>
-
-                <a href="#consult" class="btn-consult">Book a Consultation</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
+    <header class="ep-header"><div class="ep-wrap ep-header-inner"><a class="ep-logo" href="index.html" aria-label="Eden Prime Accounting"><span class="ep-logo-main">EDEN<span>.PRIME</span></span><span class="ep-logo-sub">Accounting · Tax · Advisory</span></a><nav id="ep-navigation" class="ep-nav" aria-label="Menu"><a href="index.html">Home</a><a href="index.html#about">About Us</a><details class="ep-services"><summary>Services</summary><div class="ep-dropdown"><a href="accounting-services.html" aria-current="page">Accounting &amp; Bookkeeping</a><a href="tax-services.html">Tax Services</a><a href="payroll-services.html">Payroll Services</a><a href="legal-follow-up.html">Compliance Follow-Up</a><a href="index.html#international">U.S. Company Formation</a></div></details><a href="index.html#international">International Business</a><a href="#consult">Contact</a><a class="ep-cta" href="#consult">Book a Consultation</a></nav><div class="ep-languages" aria-label="Languages"><a href="index.html" lang="en" hreflang="en" title="English">EN</a><a href="turkce.html" lang="tr" hreflang="tr" title="Türkçe">TR</a><a href="uzbekistan.html" lang="uz" hreflang="uz" title="O‘zbekcha">UZ</a></div><button class="ep-toggle" type="button" aria-controls="ep-navigation" aria-expanded="false" aria-label="Menu">☰</button></div></header><main>
 
         <!-- SUBPAGE HERO -->
         <section class="subpage-hero">
@@ -951,17 +913,14 @@
 
                 <div class="vision-column">
                     <div class="vision-frame">
-                        <img
-                            src="Vision1.png"
-                            alt="Comprehensive accounting cycle and financial vision"
-                        >
+                        <div class="ep-cycle"><div class="ep-cycle-label">The accounting cycle</div><h3>From accurate records to informed decisions.</h3><div class="ep-cycle-step"><span>01</span><div><strong>Structure and system setup</strong><p>Build a clear accounting foundation.</p></div></div><div class="ep-cycle-step"><span>02</span><div><strong>Accurate ongoing records</strong><p>Keep financial transactions organized and current.</p></div></div><div class="ep-cycle-step"><span>03</span><div><strong>Clear financial statements</strong><p>Turn records into meaningful reporting.</p></div></div><div class="ep-cycle-step"><span>04</span><div><strong>Insight and financial vision</strong><p>Support planning and business decisions.</p></div></div></div>
                     </div>
 
                     <p class="image-caption">
                         Eden Prime’s accounting framework connects business
                         setup, digital bookkeeping, financial reporting,
                         analysis, tax coordination, and long-term planning.
-                    </p>
+                    </p><a class="ep-cycle-original" href="Vision1.png" target="_blank" rel="noopener">View original accounting cycle illustration</a>
                 </div>
 
                 <article class="story-content">
@@ -1257,18 +1216,14 @@
 
                             <div class="form-group">
                                 <label for="brief">Accounting Needs</label>
-                                <textarea
-                                    id="brief"
-                                    rows="4"
-                                    placeholder="Tell us about your current accounting system and the support you need."
-                                ></textarea>
+                                <textarea id="brief" rows="4" placeholder="Tell us about your current accounting system and the support you need."></textarea>
                             </div>
 
                             <button type="submit" class="btn-submit">
                                 Request a Consultation
                             </button>
 
-                        </form>
+                        <p class="form-note-ep">This prepares an email in your email app; nothing is sent automatically. Please do not include sensitive tax or banking information.</p></form>
                     </div>
 
                 </div>
@@ -1278,96 +1233,8 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <div class="container">
-
-            <div class="footer-main">
-
-                <div class="footer-brand">
-                    <h3>EDEN<span>.PRIME</span></h3>
-
-                    <p>
-                        Reliable accounting, bookkeeping, payroll, tax, and
-                        financial reporting for growing businesses.
-                    </p>
-                </div>
-
-                <div class="footer-links">
-                    <h5>Services</h5>
-
-                    <ul>
-                        <li><a href="accounting-services.html">Accounting</a></li>
-                        <li><a href="payroll-services.html">Payroll</a></li>
-                        <li><a href="tax-services.html">Tax Services</a></li>
-                        <li><a href="corporate-setup.html">Corporate Setup</a></li>
-                        <li><a href="legal-follow-up.html">Legal Follow-Up</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-links">
-                    <h5>Navigate</h5>
-
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#consult">Consult</a></li>
-                        <li>
-                            <a href="mailto:info@edenprimeacc.com">
-                                Contact
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-                <div>
-                    © <span id="currentYear"></span>
-                    Eden Prime Accounting Services. All rights reserved.
-                </div>
-
-                <div class="footer-bottom-right">
-                    Accounting • Bookkeeping • Reporting • Advisory
-                </div>
-            </div>
-
-        </div>
-    </footer>
-
-    <script>
-        const menuToggle = document.getElementById("menuToggle");
-        const mainNav = document.getElementById("mainNav");
-        const dropdown = document.querySelector(".nav-dropdown");
-        const dropdownButton = document.querySelector(".nav-dropdown-button");
-        const currentYear = document.getElementById("currentYear");
-        const consultForm = document.getElementById("consultForm");
-
-        menuToggle.addEventListener("click", function () {
-            const isOpen = mainNav.classList.toggle("open");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                isOpen ? "true" : "false"
-            );
-        });
-
-        dropdownButton.addEventListener("click", function () {
-            if (window.innerWidth <= 900) {
-                dropdown.classList.toggle("open");
-            }
-        });
-
-        mainNav.querySelectorAll("a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                mainNav.classList.remove("open");
-                dropdown.classList.remove("open");
-                menuToggle.setAttribute("aria-expanded", "false");
-            });
-        });
-
-        currentYear.textContent = new Date().getFullYear();
-
-        consultForm.addEventListener("submit", function (event) {
+    <footer class="ep-footer"><div class="ep-wrap"><div class="ep-footer-grid"><div><a class="ep-logo" href="index.html" aria-label="Eden Prime Accounting"><span class="ep-logo-main">EDEN<span>.PRIME</span></span><span class="ep-logo-sub">Accounting · Tax · Advisory</span></a><p>Integrated accounting, bookkeeping, tax, payroll and financial reporting services.</p></div><div><h4>Explore Eden Prime</h4><div class="ep-footer-links"><a href="accounting-services.html" aria-current="page">Accounting &amp; Bookkeeping</a><a href="tax-services.html">Tax Services</a><a href="payroll-services.html">Payroll Services</a><a href="legal-follow-up.html">Compliance Follow-Up</a><a href="index.html#international">U.S. Company Formation</a></div></div><div><h4>Contact &amp; Languages</h4><div class="ep-footer-links"><a href="tel:+12014663800">+1 (201) 466-3800</a><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a><a href="index.html">English</a><a href="turkce.html">Türkçe</a><a href="uzbekistan.html">O‘zbekcha</a><a href="uzbekistan-en.html">Uzbekistan · English</a></div></div></div><div class="ep-footer-bottom"><span>© <span data-ep-year>2026</span> Eden Prime Accounting Services. All rights reserved.</span><span>Accounting · Tax · Advisory</span></div></div></footer><script>const consultForm = document.getElementById("consultForm");
+consultForm.addEventListener("submit", function (event) {
             event.preventDefault();
 
             const name = document.getElementById("name").value.trim();
@@ -1395,5 +1262,5 @@
         });
     </script>
 
-</body>
+<script src="premium.js" defer></script></body>
 </html>
