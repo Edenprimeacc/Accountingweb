@@ -781,7 +781,7 @@
             .container { padding: 0 1.25rem; }
             header { padding: 1rem 0; }
             nav { gap: 0.8rem; }
-            nav a:not(.btn-consult), .nav-dropdown { display: none; }
+            nav a:not(.btn-consult):not(.nav-turkish), .nav-dropdown { display: none; }
             .btn-consult { padding: 0.55rem 0.9rem; font-size: 0.7rem; }
             .hero { padding-top: 3.5rem; }
             .hero h1 { font-size: 2.65rem; }
@@ -792,6 +792,27 @@
             .matrix-item { min-height: 220px; }
         }
 
+        nav a.nav-turkish {
+            white-space: nowrap;
+            letter-spacing: 0.02em;
+            text-transform: none;
+            color: var(--text-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 4px;
+            padding: 0.45rem 0.65rem;
+        }
+        nav a.nav-turkish:hover, nav a.nav-turkish:focus-visible {
+            border-color: var(--accent-blue);
+            color: var(--accent-blue);
+        }
+        @media (min-width: 601px) and (max-width: 900px) {
+            .header-inner { flex-wrap: wrap; gap: 0.8rem; }
+            nav { gap: 1rem; flex-wrap: wrap; }
+        }
+        @media (max-width: 470px) {
+            .header-inner { flex-wrap: wrap; gap: 0.65rem; }
+            nav { flex: 1 1 100%; justify-content: flex-end; }
+        }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 animation-duration: 0.01ms !important;
@@ -827,6 +848,7 @@
                     </div>
                 </div>
 
+                <a href="turkce.html" class="nav-turkish" hreflang="tr" lang="tr">🇹🇷 Türkçe</a>
                 <a href="#consult" class="btn-consult">Book a Consultation</a>
             </nav>
         </div>
@@ -1055,6 +1077,7 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#consult">Consult</a></li>
+                        <li><a href="turkce.html" hreflang="tr" lang="tr">Türkçe</a></li>
                     </ul>
                 </div>
             </div>

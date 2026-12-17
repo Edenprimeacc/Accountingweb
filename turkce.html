@@ -18,35 +18,136 @@
     footer{background:#051526;color:#c8d5e1;padding:54px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:35px}footer h4{color:#fff;margin:0 0 14px}footer p,footer a{color:#b9c8d6;font-size:14px}.footer-links{display:grid;gap:8px}.copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px;color:#91a5b8;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     @media(max-width:980px){.mobile-toggle{display:block}.menu{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:22px 4%;border-top:1px solid var(--border);box-shadow:0 12px 35px rgba(7,27,51,.10);flex-direction:column;align-items:flex-start}.menu.open{display:flex}.hero-grid,.treaty-wrap{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:650px){.topbar-inner{padding:8px 0}.hero{padding:65px 0}.cards,.steps,.footer-grid{grid-template-columns:1fr}.cta-box{align-items:flex-start;flex-direction:column;padding:30px}section{padding:60px 0}h1{font-size:41px}}
+  
+    section[id]{scroll-margin-top:100px}
+    .card ul{margin:14px 0 0;padding-left:19px;color:var(--text);font-size:14px;line-height:1.55}
+    .card li+li{margin-top:6px}
+    .card .detail-link{display:inline-flex;margin-top:16px;color:var(--blue);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+    .section-intro{margin:0;color:var(--muted);font-size:17px;max-width:850px}
+    .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .cta{padding-top:54px}
+    .cta-box{align-items:flex-start}
+    .cta-contact{margin:13px 0 0!important;color:#d8e4ef}
+    .cta-contact a{text-decoration:underline;text-underline-offset:3px}
+    .contact-actions .btn{white-space:normal}
+    .menu a:focus-visible,.btn:focus-visible,.mobile-toggle:focus-visible,.detail-link:focus-visible,.footer-links a:focus-visible{outline:3px solid #1769aa;outline-offset:4px}
+    @media(max-width:1100px){.mobile-toggle{display:block}.menu{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:22px 4%;border-top:1px solid var(--border);box-shadow:0 12px 35px rgba(7,27,51,.10);flex-direction:column;align-items:flex-start}.menu.open{display:flex}}
+    @media(max-width:420px){.brand-text strong{font-size:15px}.brand-text span{font-size:10px}.brand{gap:8px}.brand-mark{width:37px;height:37px;border-radius:10px}.nav{gap:10px}.mobile-toggle{font-size:19px;padding:6px 10px}.hero{padding:52px 0}.hero-grid{gap:28px}h1{font-size:35px}.card{padding:22px}.hero-card{padding:22px}}
   </style>
 </head>
+
 <body>
-  <div class="topbar"><div class="container topbar-inner"><div>Türkçe ve İngilizce profesyonel destek</div><div class="topbar-links"><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a><a href="tel:+12014663800">201-466-3800</a></div></div></div>
-  <header><div class="container nav"><a class="brand" href="index.html"><div class="brand-mark">EP</div><div class="brand-text"><strong>Eden Prime Accounting</strong><span>Accounting • Tax • Reporting</span></div></a><button class="mobile-toggle" onclick="toggleMenu()">☰</button><nav class="menu" id="mainMenu"><a href="#hizmetler">Hizmetler</a><a href="#tax-treaty">Tax Treaty</a><a href="#surec">Çalışma Süreci</a><a href="contact.html">İletişim</a><a class="language" href="index.html">🌐 English</a><a class="login-btn" href="client-login.html">Müşteri Girişi</a></nav></div></header>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>New Jersey merkezli • ABD genelinde Türkçe ve İngilizce destek</div>
+      <div class="topbar-links"><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a><a href="tel:+12014663800">+1 (201) 466-3800</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Eden Prime Accounting İngilizce ana sayfa">
+        <div class="brand-mark">EP</div><div class="brand-text"><strong>Eden Prime Accounting</strong><span>Accounting • Tax • Reporting</span></div>
+      </a>
+      <button class="mobile-toggle" type="button" aria-label="Menüyü aç" aria-controls="mainMenu" aria-expanded="false">☰</button>
+      <nav class="menu" id="mainMenu" aria-label="Ana menü">
+        <a href="#hizmetler">Hizmetler</a><a href="#sirket">Şirket Kuruluşu</a><a href="#tax-treaty">Türkiye–ABD Vergi</a><a href="#surec">Çalışma Süreci</a><a href="#iletisim">İletişim</a><a class="language" href="index.html" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
   <main>
-    <section class="hero"><div class="container hero-grid"><div><span class="eyebrow">🇹🇷 Amerika'da Türkçe Muhasebe Desteği</span><h1>İşletmeniz için güvenilir muhasebe, vergi ve finansal danışmanlık</h1><p>Eden Prime Accounting; bireylere, girişimcilere ve işletmelere muhasebe, vergi, payroll, şirket kuruluşu ve finansal raporlama alanlarında Türkçe ve İngilizce destek sunar.</p><div class="hero-actions"><a class="btn btn-primary" href="contact.html">Görüşme Talep Et</a><a class="btn btn-secondary" href="#hizmetler">Hizmetleri İncele</a></div></div><aside class="hero-card"><h3>Tek noktadan profesyonel destek</h3><ul class="checklist"><li>Bookkeeping ve muhasebe kayıtları</li><li>Bireysel ve işletme vergi beyannameleri</li><li>Payroll, W-2 ve 1099 işlemleri</li><li>LLC ve corporation kuruluş desteği</li><li>Financial Health ve yönetim raporları</li><li>Türkiye–ABD Tax Treaty değerlendirmesi</li></ul></aside></div></section>
-    <section class="services" id="hizmetler"><div class="container"><div class="section-head"><span class="section-label">Hizmetlerimiz</span><h2>İngilizce sitemizdeki hizmetlerin Türkçe özeti</h2><p>İşletmenizin günlük kayıtlarından vergi planlamasına kadar ihtiyaç duyduğu temel finansal hizmetleri tek çatı altında sunuyoruz.</p></div><div class="cards">
-      <article class="card"><div class="card-icon">📘</div><h3>Muhasebe ve Bookkeeping</h3><p>Gelir-gider kayıtları, banka mutabakatları, hesap planı düzenleme, aylık kapanış ve düzenli finansal kayıt hizmetleri.</p></article>
-      <article class="card"><div class="card-icon">🧾</div><h3>Vergi Hizmetleri</h3><p>Bireysel ve işletme vergi beyannameleri, vergi planlaması, deduction değerlendirmesi, IRS yazışmaları ve kayıt temizliği.</p></article>
-      <article class="card"><div class="card-icon">👥</div><h3>Payroll Hizmetleri</h3><p>Bordro işlemleri, payroll tax compliance, W-2, W-3, 1099-NEC, 1099-MISC ve payroll cleanup desteği.</p></article>
-      <article class="card"><div class="card-icon">🏢</div><h3>Şirket Kuruluşu</h3><p>LLC ve corporation kuruluş süreci, EIN başvurusu, entity seçimi, kayıt gereklilikleri ve işletme başlangıç danışmanlığı.</p></article>
-      <article class="card"><div class="card-icon">📊</div><h3>Finansal Raporlama</h3><p>Profit & Loss, Balance Sheet, Cash Flow, bütçe karşılaştırmaları, finansal analiz ve yönetim raporları.</p></article>
-      <article class="card"><div class="card-icon">💻</div><h3>QuickBooks ve Yazılım</h3><p>QuickBooks kurulumu, cleanup, hesap bağlantıları, rapor düzenleme ve işletmenize uygun muhasebe yazılımı danışmanlığı.</p></article>
-      <article class="card"><div class="card-icon">🩺</div><h3>Financial Health</h3><p>Gelir, gider, kârlılık, cash flow, alacaklar, borçlar ve finansal performans göstergelerinin düzenli değerlendirilmesi.</p></article>
-      <article class="card"><div class="card-icon">🔎</div><h3>Audit Hazırlığı</h3><p>Belgelerin düzenlenmesi, kayıtların kontrol edilmesi, açıklama dosyalarının hazırlanması ve denetime hazır muhasebe sistemi.</p></article>
-      <article class="card"><div class="card-icon">🤝</div><h3>Danışmanlık</h3><p>İşletme yapısı, gider yönetimi, iç kontrol, finansal süreçler ve daha doğru kararlar için profesyonel muhasebe danışmanlığı.</p></article>
-    </div></div></section>
-    <section id="tax-treaty"><div class="container treaty-wrap"><div class="treaty-panel"><span class="section-label" style="color:#9bc8ec">Türkiye–ABD</span><h2>Tax Treaty danışmanlığı</h2><p>Türkiye ile Amerika Birleşik Devletleri arasındaki gelir vergisi anlaşması, belirli koşullarda çifte vergilendirmenin önlenmesine veya bazı gelir türlerinin farklı şekilde değerlendirilmesine yardımcı olabilir.</p><p>Anlaşmanın uygulanması; kişinin vergi mukimliği, göçmenlik statüsü, gelir türü, çalışma şekli, Amerika'da bulunma süresi ve ilgili vergi formuna göre ayrı ayrı incelenmelidir.</p><a class="btn btn-primary" href="contact.html">Tax Treaty Görüşmesi</a></div><div class="treaty-points">
-      <div class="treaty-point"><strong>Vergi mukimliği değerlendirmesi</strong>Amerika ve Türkiye bakımından kişinin hangi ülkede vergi mukimi sayılabileceği ve treaty kurallarının duruma etkisi incelenir.</div>
-      <div class="treaty-point"><strong>Gelir türünün belirlenmesi</strong>Ücret, serbest meslek, işletme kazancı, faiz, temettü, kira ve diğer gelirlerin anlaşma kapsamında nasıl ele alınabileceği değerlendirilir.</div>
-      <div class="treaty-point"><strong>Uygun formlar ve açıklamalar</strong>Gerektiğinde Form 1040-NR, Form 8833, Form W-8BEN veya ilgili diğer formlar açısından durum değerlendirmesi yapılır.</div>
-      <div class="treaty-point"><strong>Çifte vergilendirme riski</strong>Foreign tax credit, treaty exemption ve gelir bildirimi bakımından olası yükümlülükler birlikte ele alınır.</div>
-      <div class="disclaimer">Bu bölüm genel bilgilendirme amaçlıdır. Tax Treaty hükümleri herkes için otomatik olarak uygulanmaz. Sonuç, kişinin bireysel koşullarına ve güncel vergi kurallarına göre belirlenir.</div>
-    </div></div></section>
-    <section class="process" id="surec"><div class="container"><div class="section-head"><span class="section-label">Çalışma Sürecimiz</span><h2>Basit, düzenli ve anlaşılır bir süreç</h2><p>Önce ihtiyacınızı belirler, sonra işletmenize uygun kapsam ve çalışma planını oluştururuz.</p></div><div class="steps"><div class="step"><div class="step-number">1</div><h3>İlk Görüşme</h3><p>İşletmeniz, gelir yapınız ve mevcut muhasebe sisteminiz değerlendirilir.</p></div><div class="step"><div class="step-number">2</div><h3>Dosya İncelemesi</h3><p>Banka kayıtları, muhasebe raporları, önceki beyannameler ve eksikler incelenir.</p></div><div class="step"><div class="step-number">3</div><h3>Çalışma Planı</h3><p>Hizmet kapsamı, teslim tarihleri ve düzenli raporlama yöntemi belirlenir.</p></div><div class="step"><div class="step-number">4</div><h3>Düzenli Takip</h3><p>Finansal kayıtlar güncellenir, raporlar hazırlanır ve önemli konular paylaşılır.</p></div></div></div></section>
-    <section class="cta"><div class="container"><div class="cta-box"><div><h2>Türkçe muhasebe desteğine mi ihtiyacınız var?</h2><p>İşletmenizin ihtiyacını birlikte değerlendirelim.</p></div><a class="btn btn-primary" href="contact.html">Bizimle İletişime Geçin</a></div></div></section>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🇹🇷 Amerika'da Türkçe Muhasebe ve Vergi Desteği</span>
+          <h1>İşletmeniz için tüm finansal hizmetler tek çatı altında.</h1>
+          <p>Eden Prime Accounting; bireylere, girişimcilere, küçük ve büyüyen işletmelere, kâr amacı gütmeyen kuruluşlara ve yabancı ortaklı ABD şirketlerine muhasebe, vergi, bordro, finansal raporlama ve şirket kuruluşu alanlarında Türkçe destek sunar. New Jersey merkezli ekibimiz ABD genelindeki müşterilere hizmet verir.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#iletisim">Görüşme Talep Edin</a><a class="btn btn-secondary" href="#hizmetler">Hizmetleri İnceleyin</a></div>
+        </div>
+        <aside class="hero-card">
+          <h3>Birlikte yönettiğimiz süreçler</h3>
+          <ul class="checklist"><li>Muhasebe, bookkeeping ve banka mutabakatları</li><li>Bireysel, kurumsal ve uluslararası vergi</li><li>Payroll, W-2 ve 1099 işlemleri</li><li>LLC, corporation ve EIN kuruluş desteği</li><li>Finansal analiz, raporlama ve QuickBooks</li><li>Yıllık uyum ve belge takibi</li></ul>
+        </aside>
+      </div>
+    </section>
+    <section class="services" id="hizmetler">
+      <div class="container">
+        <div class="section-head"><span class="section-label">Hizmetlerimiz</span><h2>Muhasebeden vergiye, işletmenizin tüm ihtiyaçları</h2><p>Kuruluş aşamasından günlük muhasebe kayıtlarına, yıl sonu raporlarından vergi hazırlığına kadar birbirini tamamlayan hizmetler sunuyoruz.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-icon" aria-hidden="true">📘</div><h3>Muhasebe ve Bookkeeping</h3><p>Günlük finansal kayıtları düzenli tutuyor, işletmeniz için güvenilir bir muhasebe altyapısı oluşturuyoruz.</p><ul><li>Gelir-gider kayıtları, hesap planı ve genel muhasebe defteri</li><li>Banka ve kredi kartı mutabakatları</li><li>Alacak, borç ve fatura takibi</li><li>Aylık kapanış, geçmiş dönem ve kayıt düzenleme</li></ul><a class="detail-link" href="accounting-services.html" hreflang="en">Muhasebe hizmetleri (İngilizce)</a></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">📊</div><h3>Finansal Raporlama ve Analiz</h3><p>Finansal kayıtlarınızı yönetim kararlarına yardımcı olacak anlaşılır raporlara dönüştürüyoruz.</p><ul><li>Kâr-zarar tablosu (P&amp;L), bilanço ve nakit akışı</li><li>Bütçe ve gerçekleşen sonuç karşılaştırmaları</li><li>Kârlılık, likidite, maliyet ve performans analizleri</li><li>Finansal sağlık değerlendirmesi ve yönetim raporları</li></ul></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">💻</div><h3>QuickBooks ve Muhasebe Sistemleri</h3><p>İşletmenizin ihtiyaçlarına göre dijital muhasebe süreçlerinin kurulması ve düzenlenmesi.</p><ul><li>QuickBooks kurulumu ve hesap planı</li><li>Banka bağlantıları ve işlem sınıflandırma</li><li>Geçmiş kayıtların temizlenmesi (cleanup)</li><li>Belge düzeni, raporlama ve iş akışı desteği</li></ul></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">🧾</div><h3>Bireysel ve İşletme Vergileri</h3><p>Vergi hazırlığı öncesinde şirket yapısı, ortaklık, faaliyet ve muhasebe kayıtları birlikte değerlendirilir.</p><ul><li>Bireysel vergi beyannamesi: Form 1040, Schedule C</li><li>Partnership: Form 1065; S-Corp: 1120-S; C-Corp: 1120</li><li>Tek ortaklı LLC, geçmiş yıl ve düzeltme beyannameleri</li><li>ITIN başvuru desteği, vergi planlaması ve kayıt incelemesi</li></ul><a class="detail-link" href="tax-services.html" hreflang="en">Vergi hizmetleri (İngilizce)</a></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">🌐</div><h3>Uluslararası Vergi ve Yabancı Ortaklı Şirketler</h3><p>Yabancı yatırımcıların ve ABD şirketi bulunan uluslararası girişimcilerin vergi dosyalarının değerlendirilmesi.</p><ul><li>Yabancı ortaklı LLC ve corporation vergi raporlaması</li><li>Form 5472 ve ilgili özel bildirimlerin değerlendirilmesi</li><li>Türkiye–ABD vergi anlaşması ve mukimlik değerlendirmesi</li><li>Federal ve eyalet düzeyindeki yıllık bildirim takibi</li></ul></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">🏛️</div><h3>Nonprofit ve Eyalet Vergileri</h3><p>Kâr amacı gütmeyen kuruluşlar ve işletmeler için ilgili beyan ve kayıt süreçlerinde destek.</p><ul><li>Form 990 ve 990-EZ hazırlığına destek</li><li>Yıllık kuruluş beyanları ve kayıt düzeni</li><li>Sales tax (satış vergisi) beyannameleri</li><li>Eyalet vergi bildirimleri ve IRS yazışmalarında destek</li></ul></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">👥</div><h3>Payroll ve Bordro Yönetimi</h3><p>Personel ödemelerini ve işveren raporlamasını düzenli bir süreçte yönetmenize yardımcı oluruz.</p><ul><li>Haftalık, iki haftada bir, ayda iki kez veya aylık bordro</li><li>Brüt-net ücret, vergi kesintileri ve bordro raporları</li><li>Federal ve eyalet payroll tax, Form 941 ve 944</li><li>Direct deposit, onay süreci ve payroll mutabakatı</li></ul><a class="detail-link" href="payroll-services.html" hreflang="en">Bordro hizmetleri (İngilizce)</a></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">📋</div><h3>Çalışan ve Bağımsız Yüklenici Raporları</h3><p>Personel kayıtları, bordro yazılımları ve yıl sonu bildirim süreçlerinde destek.</p><ul><li>W-2, W-3, 1099-NEC ve 1099-MISC</li><li>Yeni çalışan kayıtları ve contractor belgeleri</li><li>Gusto, QuickBooks Payroll, ADP ve Paychex desteği</li><li>Geçmiş bordro düzeltmeleri, sistem geçişi ve yazışmalar</li></ul></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">🗂️</div><h3>Denetim Hazırlığı ve Uyum Takibi</h3><p>Muhasebe, bordro ve vergi kayıtlarının düzenli ve incelenebilir olmasını destekliyoruz.</p><ul><li>Belgelerin arşivlenmesi ve kayıtların kontrolü</li><li>Vergi ve raporlama takvimlerinin izlenmesi</li><li>IRS ve eyalet bildirimleri için muhasebe desteği</li><li>Denetim öncesi finansal inceleme ve iç kontrol desteği</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section id="sirket">
+      <div class="container">
+        <div class="section-head"><span class="section-label">ABD'de Şirket Kuruluşu</span><h2>Türkiye'den ABD pazarına açılmak isteyen girişimcilere destek</h2><p>Şirket kuruluşundan sonraki muhasebe ve vergi süreçlerine kadar çevrim içi yürütülebilecek hizmetleri birlikte planlıyoruz.</p></div>
+        <div class="cards">
+          <article class="card"><h3>LLC ve Corporation Kuruluşu</h3><ul><li>Uygun şirket türü ve eyalet hakkında başlangıç değerlendirmesi</li><li>Kuruluş belgeleri ve şirket kaydı desteği</li><li>EIN başvurusu ve Registered Agent / kayıtlı adres desteği</li></ul></article>
+          <article class="card"><h3>E-Ticaret ve Uluslararası İş</h3><ul><li>Amazon, Etsy ve diğer e-ticaret platformlarına yönelik başlangıç desteği</li><li>Yazılım, tasarım ve hizmet ihracatı gibi iş modelleri için muhasebe altyapısı</li><li>Uygun iş bankacılığı seçeneklerine başvuru sürecinde yönlendirme</li></ul></article>
+          <article class="card"><h3>Kuruluş Sonrası Hizmetler</h3><ul><li>Yıllık eyalet yenilemeleri ve bildirim takvimi</li><li>Bookkeeping, finansal raporlama ve banka mutabakatı</li><li>Şirketin niteliğine uygun federal ve eyalet vergi bildirimleri</li></ul></article>
+        </div>
+        <p class="disclaimer">Şirket kuruluşu, ABD'de ikamet veya çalışma hakkı, banka hesabı ya da e-ticaret platformu onayı garantisi değildir. Kayıtlı adres ve fiili faaliyet adresi farklı olabilir. Kuruluş ve yıllık hizmetlerin kapsamı, ücretleri ve masrafları görüşmede belirlenir.</p>
+      </div>
+    </section>
+    <section id="tax-treaty" class="services">
+      <div class="container treaty-wrap">
+        <div class="treaty-panel">
+          <span class="section-label" style="color:#9bc8ec">Türkiye–ABD</span><h2>Vergi anlaşması ve uluslararası raporlama</h2>
+          <p>Türkiye ile ABD arasında gelir elde eden, yatırım yapan veya şirketi bulunan müşterilerimizin finansal kayıt ve vergi raporlama ihtiyaçlarını kendi koşullarına göre değerlendiriyoruz.</p>
+          <p>İlgili vergi anlaşması, gelir türü, vergi mukimliği ve bildirim konuları ayrıntılı inceleme gerektirebilir.</p><a class="btn btn-primary" href="#iletisim">Türkçe Görüşme Talep Edin</a>
+        </div>
+        <div class="treaty-points">
+          <div class="treaty-point"><strong>Vergi mukimliği ve gelir türü</strong>Türkiye ve ABD bağlantılı gelirler, ücret, işletme kazancı, faiz, temettü ve diğer gelirlerin raporlanması değerlendirilir.</div>
+          <div class="treaty-point"><strong>İlgili vergi formları</strong>Gerektiğinde Form 1040-NR, Form 8833, Form W-8BEN ve diğer ilgili bildirimler bakımından inceleme yapılır.</div>
+          <div class="treaty-point"><strong>Çifte vergilendirme riskinin değerlendirilmesi</strong>İlgili vergi anlaşması, yurt dışında ödenen vergiler ve kişiye veya şirkete özgü bildirim ihtiyaçları birlikte ele alınır.</div>
+          <div class="disclaimer">Bu sayfa genel hizmet tanıtımıdır; kişiye özel vergi veya hukuki görüş niteliğinde değildir. Sonuçlar her müşterinin koşuluna ve geçerli kurallara göre değerlendirilir. Hukuki konularda gerektiğinde yetkili hukuk danışmanına başvurulmalıdır.</div>
+        </div>
+      </div>
+    </section>
+    <section class="process" id="surec">
+      <div class="container">
+        <div class="section-head"><span class="section-label">Çalışma Sürecimiz</span><h2>İlk görüşmeden düzenli takibe</h2><p>İşletmenizin büyüklüğüne, faaliyetlerine ve kayıt durumuna uygun bir çalışma planı belirliyoruz.</p></div>
+        <div class="steps">
+          <div class="step"><div class="step-number">1</div><h3>İlk Görüşme</h3><p>Faaliyet, şirket yapısı, mevcut sistem ve ihtiyaçlar değerlendirilir.</p></div>
+          <div class="step"><div class="step-number">2</div><h3>Dosya İncelemesi</h3><p>Banka kayıtları, bordro, muhasebe ve önceki bildirimler incelenir.</p></div>
+          <div class="step"><div class="step-number">3</div><h3>Çalışma Planı</h3><p>Hizmet kapsamı, teslim tarihleri ve raporlama yöntemi birlikte belirlenir.</p></div>
+          <div class="step"><div class="step-number">4</div><h3>Düzenli Takip</h3><p>Kayıtlar güncellenir, raporlar hazırlanır ve önemli konular paylaşılır.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta" id="iletisim">
+      <div class="container">
+        <div class="cta-box">
+          <div><h2>Türkçe muhasebe desteğine ihtiyacınız mı var?</h2><p>İşletmeniz ve ihtiyaçlarınız hakkında bilgi verin. Size uygun hizmet kapsamını birlikte değerlendirelim.</p>
+            <div class="contact-actions"><a class="btn btn-primary" href="mailto:info@edenprimeacc.com?subject=Eden%20Prime%20-%20T%C3%BCrk%C3%A7e%20G%C3%B6r%C3%BC%C5%9Fme%20Talebi">E-posta Gönderin</a><a class="btn btn-secondary" href="tel:+12014663800">Bizi Arayın</a></div>
+            <p class="cta-contact"><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a> &nbsp; • &nbsp; <a href="tel:+12014663800">+1 (201) 466-3800</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><div class="container"><div class="footer-grid"><div><h4>Eden Prime Accounting</h4><p>Muhasebe, vergi, payroll, şirket kuruluşu, finansal raporlama ve danışmanlık hizmetleri.</p></div><div><h4>Hızlı Bağlantılar</h4><div class="footer-links"><a href="#hizmetler">Hizmetler</a><a href="#tax-treaty">Tax Treaty</a><a href="contact.html">İletişim</a><a href="client-login.html">Müşteri Girişi</a></div></div><div><h4>İletişim</h4><div class="footer-links"><a href="tel:+12014663800">201-466-3800</a><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a><a href="https://www.edenprimeacc.com">www.edenprimeacc.com</a></div></div></div><div class="copyright"><span>© 2026 Eden Prime Accounting. Tüm hakları saklıdır.</span><span>Bu site genel bilgilendirme amaçlıdır.</span></div></div></footer>
-  <script>function toggleMenu(){document.getElementById('mainMenu').classList.toggle('open')}document.querySelectorAll('#mainMenu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mainMenu').classList.remove('open')})});</script>
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Eden Prime Accounting</h4><p>New Jersey merkezli muhasebe, vergi, bordro, finansal raporlama ve şirket kuruluşu desteği.</p></div>
+        <div><h4>Hızlı Bağlantılar</h4><div class="footer-links"><a href="#hizmetler">Hizmetler</a><a href="#sirket">Şirket Kuruluşu</a><a href="#tax-treaty">Türkiye–ABD Vergi</a><a href="#surec">Çalışma Süreci</a><a href="#iletisim">İletişim</a><a href="index.html" hreflang="en">English Home</a></div></div>
+        <div><h4>İletişim</h4><div class="footer-links"><a href="tel:+12014663800">+1 (201) 466-3800</a><a href="mailto:info@edenprimeacc.com">info@edenprimeacc.com</a><a href="index.html">www.edenprimeacc.com</a></div></div>
+      </div><div class="copyright"><span>© 2026 Eden Prime Accounting. Tüm hakları saklıdır.</span><span>Bilgilendirme ve hizmet tanıtımı.</span></div>
+    </div>
+  </footer>
+  <script>
+    const menu=document.getElementById('mainMenu'),sm=document.querySelector('.mobile-toggle');
+    function closeMenu(){menu.classList.remove('open');sm.setAttribute('aria-expanded','false');sm.setAttribute('aria-label','Menüyü aç')}
+    sm.addEventListener('click',function(){if(menu.classList.contains('open')){closeMenu()}else{menu.classList.add('open');sm.setAttribute('aria-expanded','true');sm.setAttribute('aria-label','Menüyü kapat')}});
+    menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){closeMenu();sm.focus()}});
+  </script>
 </body>
 </html>
